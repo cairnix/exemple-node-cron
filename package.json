@@ -1,0 +1,17 @@
+{
+  "name": "exemple-node-cron",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemple cairnix : app Node qui planifie une tâche dans son propre process (node-cron).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "worker": "node worker.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "node-cron": "4.6.0"
+  }
+}
